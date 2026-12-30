@@ -1,0 +1,172 @@
+Filetype: IR signals file
+Version: 1
+# LeEco Super4 / uMax85 Smart TV (US, NECext address 0x4C 0x65)
+# Captured & full 0x00-0xFF sweep verified via Tuya UFO-R4Z
+#
+name: Settings
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 00 00 00 00
+#
+name: Power
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 0A 00 00 00
+#
+name: Up
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 0B 00 00 00
+#
+name: Source
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 0C 00 00 00
+#
+name: Ok
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 0D 00 00 00
+#
+name: Down
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 0E 00 00 00
+#
+name: Mute
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 0F 00 00 00
+#
+name: Left
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 10 00 00 00
+#
+name: Right
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 11 00 00 00
+#
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 15 00 00 00
+#
+name: Home
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 16 00 00 00
+#
+name: Vol_dn
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 1C 00 00 00
+#
+name: Back
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 1D 00 00 00
+#
+name: Ch_prev
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 1E 00 00 00
+#
+name: Ch_next
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 1F 00 00 00
+#
+name: Menu
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 37 00 00 00
+#
+name: HDMI_3
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 40 00 00 00
+#
+name: HDMI_2
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 41 00 00 00
+#
+name: Channels
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 43 00 00 00
+#
+name: VGA
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 44 00 00 00
+#
+name: AV
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 47 00 00 00
+#
+name: Voice
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 60 00 00 00
+#
+name: Num_123
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 61 00 00 00
+#
+name: Air_mouse
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 62 00 00 00
+#
+name: Screenshot
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 63 00 00 00
+#
+name: LeView
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 64 00 00 00
+#
+name: Netflix
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 65 00 00 00
+#
+name: Source_alt
+type: parsed
+protocol: NECext
+address: 4C 65 00 00
+command: 66 00 00 00
