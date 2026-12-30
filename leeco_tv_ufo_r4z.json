@@ -1,0 +1,132 @@
+{
+  "device": "LeEco TV (Basement)",
+  "blaster": "ZigbeeIT (Tuya UFO-R4Z / TS1201)",
+  "protocol": "NECext (address 0x4C 0x65)",
+  "mqtt_topic": "zigbee2mqtt/ZigbeeIT/set",
+  "codes": {
+    "settings": {
+      "nec_cmd": "0x00",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACMAIwAjACMAIwAjACMAIwAjACHzACMAIwApoGMAKaBjACmgYwApoGMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "power": {
+      "nec_cmd": "0x0A",
+      "captured": "BQQjehEaAsABAagGgAPAAUAPQAFABwNYAhoCwAfAC0APwAHAC8AH4AMBwBNAB+ADO0APC6gGGgIKpQQj9AgaAg==",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACMAIwApoGMAIwAjACMAIwAjACHzACMAIwApoGMAIwAjACmgYwAjACMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "up": {
+      "nec_cmd": "0x0B",
+      "captured": "ByAjoBH1AVMCgAMBvwaAA+ADD0ALQBfgAwfAC+ADF+ADC0Af4AsD4AMjQAuAAwlTAvWkICPLCFMC",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACMAIwApoGMAIwAjACMAIwAjACHzACMAIwAjACMAIwAjACmgYwAjACMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "input": {
+      "nec_cmd": "0x0C",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACmgYwApoGMAIwAjACMAIwAjACHzACMAIwApoGMAKaBjACMAIwAjACMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "ok": {
+      "nec_cmd": "0x0D",
+      "captured": "BRUjhREdAsABAakGgAPAAUAPQAHgBwdAAUATQANAAeADB8AL4AcBQBcCYAIdYAFAC+ADAwfvpBUj+wgdAg==",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACmgYwApoGMAIwAjACMAIwAjACHzACMAIwAjACMAKaBjACMAIwAjACMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "down": {
+      "nec_cmd": "0x0E",
+      "captured": "BRMjiREeAsABAaUGgAPAAUAPQAHgBwdAAUATQAPAAUALwANAAQJZAh7gAAFAF8ABQBdAD+ADAwfxpBMjzQgeAg==",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACmgYwApoGMAIwAjACMAIwAjACHzACMAIwApoGMAIwAjACMAIwAjACMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "mute": {
+      "nec_cmd": "0x0F",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACmgYwApoGMAIwAjACMAIwAjACHzACMAIwAjACMAIwAjACMAIwAjACMAKaBjACmgYwApoGBTACmgYwAg=="
+    },
+    "left": {
+      "nec_cmd": "0x10",
+      "captured": "CCUjdBEZAl4CGWABAaMGgAPAAUAPQAHgBwdAAUATQAPAAcBDQAdAF0AHwAFAD4ADAF5gBw9eAhkCowYZAqMGGQKjBhkC",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACMAIwAjACMAKaBjACMAIwAjACHzACMAIwApoGMAKaBjACmgYwApoGMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "right": {
+      "nec_cmd": "0x11",
+      "captured": "BRcjcREhAsABAaMGgAPAAUAPQAHgBwdAAUATQANAAcAHwAHgBw9AAUATwANAAQujBiECowYhAqMGIQI=",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACMAIwAjACMAKaBjACMAIwAjACHzACMAIwAjACMAKaBjACmgYwApoGMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "vol_up": {
+      "nec_cmd": "0x15",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAKaBjACMAIwAjACHzACMAIwAjACMAKaBjACMAIwApoGMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "home": {
+      "nec_cmd": "0x16",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACmgYwAjACMAKaBjACMAIwAjACHzACMAIwApoGMAIwAjACMAIwApoGMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "vol_down": {
+      "nec_cmd": "0x1C",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACmgYwApoGMAKaBjACMAIwAjACHzACMAIwApoGMAKaBjACMAIwAjACMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "back": {
+      "nec_cmd": "0x1D",
+      "captured": "BREjcxEgAsABAacGgAPAAUAPQAHgBwdAAUATQANAAeADB0ALQAPgBwHgBxNAD8ADB/ekESPjCCAC",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACmgYwApoGMAKaBjACMAIwAjACHzACMAIwAjACMAKaBjACMAIwAjACMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "ch_down": {
+      "nec_cmd": "0x1E",
+      "captured": "BREjihEfAsABAakGgAPAAUAPQAHgBwdAAUATQAPAAUAL4AMD4AMBQBfgBwFAE8ADB/GkESPPCB8C",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACmgYwApoGMAKaBjACMAIwAjACHzACMAIwApoGMAIwAjACMAIwAjACMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "ch_up": {
+      "nec_cmd": "0x1F",
+      "captured": "BR8jcREaAsABAa8GgAMCXAIaYAFAD0AB4AcHQAFAE0ADQCtAB+AHA8ABQB9AAcAHwAHgAy8H6aQfI88IGgI=",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACmgYwApoGMAKaBjACMAIwAjACHzACMAIwAjACMAIwAjACMAIwAjACMAIwAjACmgYwApoGBTACmgYwAg=="
+    },
+    "menu": {
+      "nec_cmd": "0x37",
+      "captured": "BSgjbBEgAsABAaYGgAPAAUAPQAHgBwdAAUATQANAAUAHwANAAeADC+AHAUAbwAFACwumBiAC86QoI8gIIAI=",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACmgYwAjACMAKaBjACmgYwAjACHzACMAIwAjACMAIwAjACMAIwApoGMAIwAjACMAIwApoGBTACmgYwAg=="
+    },
+    "hdmi_3": {
+      "nec_cmd": "0x40",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACMAIwAjACMAIwAjACMAIwApoGHzACMAIwApoGMAKaBjACmgYwApoGMAKaBjACmgYwAjACBTACmgYwAg=="
+    },
+    "hdmi_2": {
+      "nec_cmd": "0x41",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACMAIwAjACMAIwAjACMAIwApoGHzACMAIwAjACMAKaBjACmgYwApoGMAKaBjACmgYwAjACBTACmgYwAg=="
+    },
+    "channels_google_play": {
+      "nec_cmd": "0x43",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACMAIwAjACMAIwAjACMAIwApoGHzACMAIwAjACMAIwAjACmgYwApoGMAKaBjACmgYwAjACBTACmgYwAg=="
+    },
+    "vga": {
+      "nec_cmd": "0x44",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACmgYwAjACMAIwAjACMAIwApoGHzACMAIwApoGMAKaBjACMAIwApoGMAKaBjACmgYwAjACBTACmgYwAg=="
+    },
+    "av": {
+      "nec_cmd": "0x47",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACmgYwAjACMAIwAjACMAIwApoGHzACMAIwAjACMAIwAjACMAIwApoGMAKaBjACmgYwAjACBTACmgYwAg=="
+    },
+    "voice_mic": {
+      "nec_cmd": "0x60",
+      "captured": "BfIikREgAsABAaMGgAPAAUAPQAHgBwdAAUATQAPgDwFAG0ADQAFAB+AHAwsgAiACIAIgAqMGIAI=",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACMAIwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACmgYwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    },
+    "num_123": {
+      "nec_cmd": "0x61",
+      "captured": "BSAjZREcAsABAakGgAPAAUAPA1sCHAJAB0ABwAdAAUALQANAAcAHQCtAA0ABQBNAA8ABQAvgAwPAAQupBhwC3qQgI9sIHAI=",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACMAIwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACmgYwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    },
+    "air_mouse": {
+      "nec_cmd": "0x62",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACMAIwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACmgYwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    },
+    "screenshot": {
+      "nec_cmd": "0x63",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACMAIwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACmgYwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    },
+    "le_button": {
+      "nec_cmd": "0x64",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAKaBjACMAIwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    },
+    "netflix": {
+      "nec_cmd": "0x65",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACMAIwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    },
+    "input_alt": {
+      "nec_cmd": "0x66",
+      "tuya_b64": "HygjlBEwAjACMAIwAjACmgYwApoGMAIwAjACMAIwApoGHzACMAIwApoGMAIwAjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwAjACMAKaBjACmgYwAjACMAIwAjACmgYwApoGHzACMAIwApoGMAIwAjACMAIwApoGMAKaBjACMAIwAjACBTACmgYwAg=="
+    }
+  }
+}
